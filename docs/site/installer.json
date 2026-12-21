@@ -5,7 +5,7 @@
    "kind": "installer",
    "version": "0.2.23",
    "date": "2026-12-20T21:58Z",
-   "text": "• **Downloads paused by GitHub:** when many players download at the same time, GitHub asks to wait. The app no longer says the token is wrong: it shows when the download can continue and **continues by itself** at that time (keep the app open).\n• Your existing saves are not touched."
+   "text": "• **64-bit device required:** this app requires a 64-bit architecture (arm64-v8a). It will not install on 32-bit devices (armeabi-v7a, armv8l).\n• **Downloads paused by GitHub:** when many players download at the same time, GitHub asks to wait. The app no longer says the token is wrong: it shows when the download can continue and **continues by itself** at that time (keep the app open).\n• Your existing saves are not touched."
   },
   {
    "id": "installer-0.2.22",
